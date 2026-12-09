@@ -1,16 +1,18 @@
-## Hi there 👋
+# 💫 About Me:
+# GitHub Profile README – Personal Branding Prompt<br><br>Create a clean, modern, professional, and visually engaging GitHub Profile README for me. I want it to reflect my current journey from Computer Science student to aspiring Product Designer / UX Designer.<br><br>## About me<br><br>I'm a B.Tech Computer Science and Engineering student, graduating in 2027, currently transitioning towards Product Design, UI/UX, and human-centred digital product development.<br><br>I come from a technical background, but I'm particularly interested in the intersection of technology, design, human psychology, accessibility, and business problem-solving.<br><br>I'm interested in understanding not just how products work, but why people use them, what problems they solve, and how thoughtful design can make technology more intuitive, inclusive, and meaningful.<br><br>My long-term direction is Product Design, with an interest in strategic UX, product thinking, and AI-enabled experiences.<br><br>## What I'm currently learning<br><br>- Google UX Design Professional Certificate (Coursera).<br>- UX research fundamentals and understanding user needs.<br>- Design thinking, design sprints, and problem definition.<br>- Personas, user stories, and user journey maps.<br>- Wireframing, prototyping, and interaction design.<br>- Accessibility, inclusive design, and universal design.<br>- Figma and visual interface design.<br>- HTML, CSS, and foundational web technologies.<br>- Exploring how AI tools can support product development and design workflows.<br><br>Represent these as learning areas rather than implying professional-level expertise.<br><br>## What I'm exploring<br><br>I'm particularly curious about:<br><br>- Designing accessible and inclusive digital experiences.<br>- How psychology and human behaviour influence product decisions.<br>- Turning everyday problems into meaningful product opportunities.<br>- Understanding user frustrations through research and observation.<br>- Financial technology and personal finance experiences.<br>- AI-assisted product experiences and human-AI interaction.<br>- The relationship between usability, aesthetics, and business goals.<br><br>## Projects and work<br><br>Include a section for projects, with space to link my GitHub repositories and future portfolio case studies.<br><br>One of my current projects is:<br><br>**Where Is My Money Going?**<br><br>A personal finance and spending-awareness application concept focused on helping students and young adults understand their spending habits, organise everyday expenses, manage savings goals, and gain better visibility into their available money.<br><br>I'm developing the UX case study around exploratory research, informal conversations, contextual observations, problem definition, and product thinking.<br><br>Do not exaggerate my individual coding contribution to the original academic project. Emphasise the UX research and design work I am developing around the problem.<br><br>Leave room for future projects from my Google UX Design Certificate.<br><br>## Writing and knowledge sharing<br><br>I'm also interested in sharing what I learn through articles, reflections, and design-related research.<br><br>Potential topics include:<br>- Universal Design vs Inclusive Design vs Equity-Focused Design.<br>- Accessibility and assistive technologies.<br>- Design sprints and creative problem-solving.<br>- Personas, user stories, and journey maps.<br>- UX research and better survey design.<br>- How everyday experiences can reveal product-design opportunities.<br><br>Include placeholders for my LinkedIn, Substack, and portfolio links.<br><br>## Technical background<br><br>Present my Computer Science background as an advantage in understanding how digital products are developed and how designers collaborate with engineers.<br><br>Include only technologies and tools I have actually used or am currently learning. Do not invent programming proficiency, project experience, certifications, or achievements.<br><br>## Design direction for the README<br><br>- Modern, minimal, and professional.<br>- Strong visual hierarchy and readable sections.<br>- A subtle design-oriented aesthetic rather than a generic developer profile.<br>- Use GitHub-compatible Markdown.<br>- Use badges selectively, not excessively.<br>- Include sections for About Me, Current Learning, Areas of Interest, Projects
 
-<!--
-**jithinseb/jithinseb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/jithinxd) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jithinzseb@gmail.com) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💻 Tech Stack:
+![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=jithinseb&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=jithinseb&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=jithinseb&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+---
+[![](https://komarev.com/ghpvc/?username=jithinseb&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
