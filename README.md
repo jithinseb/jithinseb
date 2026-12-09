@@ -1,5 +1,26 @@
-# 💫 About Me:
-# GitHub Profile README – Personal Branding Prompt<br><br>Create a clean, modern, professional, and visually engaging GitHub Profile README for me. I want it to reflect my current journey from Computer Science student to aspiring Product Designer / UX Designer.<br><br>## About me<br><br>I'm a B.Tech Computer Science and Engineering student, graduating in 2027, currently transitioning towards Product Design, UI/UX, and human-centred digital product development.<br><br>I come from a technical background, but I'm particularly interested in the intersection of technology, design, human psychology, accessibility, and business problem-solving.<br><br>I'm interested in understanding not just how products work, but why people use them, what problems they solve, and how thoughtful design can make technology more intuitive, inclusive, and meaningful.<br><br>My long-term direction is Product Design, with an interest in strategic UX, product thinking, and AI-enabled experiences.<br><br>## What I'm currently learning<br><br>- Google UX Design Professional Certificate (Coursera).<br>- UX research fundamentals and understanding user needs.<br>- Design thinking, design sprints, and problem definition.<br>- Personas, user stories, and user journey maps.<br>- Wireframing, prototyping, and interaction design.<br>- Accessibility, inclusive design, and universal design.<br>- Figma and visual interface design.<br>- HTML, CSS, and foundational web technologies.<br>- Exploring how AI tools can support product development and design workflows.<br><br>Represent these as learning areas rather than implying professional-level expertise.<br><br>## What I'm exploring<br><br>I'm particularly curious about:<br><br>- Designing accessible and inclusive digital experiences.<br>- How psychology and human behaviour influence product decisions.<br>- Turning everyday problems into meaningful product opportunities.<br>- Understanding user frustrations through research and observation.<br>- Financial technology and personal finance experiences.<br>- AI-assisted product experiences and human-AI interaction.<br>- The relationship between usability, aesthetics, and business goals.<br><br>## Projects and work<br><br>Include a section for projects, with space to link my GitHub repositories and future portfolio case studies.<br><br>One of my current projects is:<br><br>**Where Is My Money Going?**<br><br>A personal finance and spending-awareness application concept focused on helping students and young adults understand their spending habits, organise everyday expenses, manage savings goals, and gain better visibility into their available money.<br><br>I'm developing the UX case study around exploratory research, informal conversations, contextual observations, problem definition, and product thinking.<br><br>Do not exaggerate my individual coding contribution to the original academic project. Emphasise the UX research and design work I am developing around the problem.<br><br>Leave room for future projects from my Google UX Design Certificate.<br><br>## Writing and knowledge sharing<br><br>I'm also interested in sharing what I learn through articles, reflections, and design-related research.<br><br>Potential topics include:<br>- Universal Design vs Inclusive Design vs Equity-Focused Design.<br>- Accessibility and assistive technologies.<br>- Design sprints and creative problem-solving.<br>- Personas, user stories, and journey maps.<br>- UX research and better survey design.<br>- How everyday experiences can reveal product-design opportunities.<br><br>Include placeholders for my LinkedIn, Substack, and portfolio links.<br><br>## Technical background<br><br>Present my Computer Science background as an advantage in understanding how digital products are developed and how designers collaborate with engineers.<br><br>Include only technologies and tools I have actually used or am currently learning. Do not invent programming proficiency, project experience, certifications, or achievements.<br><br>## Design direction for the README<br><br>- Modern, minimal, and professional.<br>- Strong visual hierarchy and readable sections.<br>- A subtle design-oriented aesthetic rather than a generic developer profile.<br>- Use GitHub-compatible Markdown.<br>- Use badges selectively, not excessively.<br>- Include sections for About Me, Current Learning, Areas of Interest, Projects
+Hey, I'm Jithin Sebastian 👋
+
+Computer Science Student | Aspiring Product Designer | Curious Problem Solver
+
+I'm a Computer Science and Engineering student exploring the intersection of technology, human behaviour, and design.
+
+My interest lies in understanding people, identifying everyday problems, and translating those insights into thoughtful digital experiences. I'm particularly drawn to Product Design, UX Research, Interaction Design, Accessibility, and the psychology behind how people interact with technology.
+
+I enjoy looking beyond how a product works and exploring why it works, who it serves, and how it could be made better.
+
+🚀 What I'm Currently Working On
+
+Learning and practising UX design through the Google UX Design Professional Certificate.
+
+Exploring user research, problem definition, design thinking, and design sprints.
+
+Learning to create user personas, user stories, journey maps, wireframes, and prototypes.
+
+Developing my understanding of accessibility, inclusive design, and human-centred experiences.
+
+Building UX case studies around real-world problems and everyday observations.
+
+Exploring how AI tools can support product development and design workflows.
 
 
 ## 🌐 Socials:
